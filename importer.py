@@ -38,10 +38,14 @@ def createSource(n):
   f.close()
   
   
-
+def createFolder(n):
+  n = str(n)
+  if not os.path.exists("day" + n.zfill(2)):
+    os.makedirs("day" + n.zfill(2))
 
 if datetime.today().month == 12:
   t = datetime.today().day
+  createFolder(t)
   getInput(t)
   createSource(t)
 else:
