@@ -1,3 +1,5 @@
+# Extremely hardcoded
+
 def perform(input, operation):
   if operation == -1:
     return input
