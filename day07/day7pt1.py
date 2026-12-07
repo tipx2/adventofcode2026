@@ -21,4 +21,5 @@ while len(coords) != cur_len:
       p = coords[line[4]]
       coords[line[0]] = (p[0] + int(dx), p[1] + int(dy))
 
+print(len(coords))
 print(coords["SHOVEL"])
